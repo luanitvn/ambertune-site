@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ambertune: Guitar Tuner, Chords & Metronome</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="description" content="Tune guitar, ukulele and bass, look up chords and keep time. Works offline.">
+<link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+:root{--bg:#f7f4ef;--surface:#ffffff;--ink:#1e1a15;--ink2:#5c5349;--brand:#9a5b00;--amber:#f5a524;--line:#d9d1c6;--soft:#fcebcf;
+--sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--surface:#1b1917;--ink:#f4efe8;--ink2:#b5aca2;--brand:#f5a524;--line:#3b3632;--soft:#3a2a12;color-scheme:dark}}
+@font-face{font-family:"Manrope";src:url(manrope.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.65 var(--sans)}
+a{color:var(--brand)}a:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.top{padding:20px 0}header.top .wrap{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.brand svg{border-radius:9px}
+nav a{margin-left:16px;font-weight:700;text-decoration:none}
+main.doc{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:28px 24px;margin:8px auto 40px}
+main.doc h1{font-size:32px;line-height:1.2;margin:0 0 8px;letter-spacing:-.01em}main.doc h2{font-size:22px;margin:32px 0 8px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--bg)}footer{color:var(--ink2);font-size:14px;padding:0 0 40px}
+.hero{padding:40px 0 24px}.hero h1{font-size:40px;line-height:1.15;margin:0 0 12px;letter-spacing:-.02em}.lead{font-size:19px;color:var(--ink2);max-width:34em}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:24px 0 40px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px}.card h2{font-size:18px;margin:0 0 6px}.card p{margin:0;color:var(--ink2);font-size:15px}
+.pill{display:inline-block;background:var(--soft);color:var(--brand);font-weight:700;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:14px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="./"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 108 108"><rect width="108" height="108" fill="#1b1917"/><circle cx="54" cy="54" r="46" fill="none" stroke="#2a2622" stroke-width="1.5"/><circle cx="54" cy="54" r="40" fill="none" stroke="#2a2622" stroke-width="1" stroke-dasharray="1.5 3"/><g transform="translate(5.40 5.40) scale(0.9)"><path d="M54 20C76 20 88 29 88 43C88 61 68 81 57.5 89.5C55.5 91.2 52.5 91.2 50.5 89.5C40 81 20 61 20 43C20 29 32 20 54 20Z" fill="#f5a524"></path><path d="M36.7 50A20 20 0 0 1 71.3 50" fill="none" stroke="#1a1206" stroke-width="6" stroke-linecap="round"></path><line x1="54" y1="31" x2="54" y2="35" stroke="#1a1206" stroke-width="3" stroke-linecap="round"></line><line x1="54" y1="60" x2="54" y2="40" stroke="#1a1206" stroke-width="5" stroke-linecap="round"></line><circle cx="54" cy="60" r="5" fill="#1a1206"></circle></g></svg>
+Ambertune</a>
+<nav><a href="privacy">Privacy</a><a href="terms">Terms</a></nav></div></header>
+<div class="wrap"><section class="hero"><span class="pill">Android</span><h1>Tune, find the chord, keep the beat.</h1><p class="lead">Ambertune is a tuner, chord library and metronome for guitar, ukulele and bass. It works offline, and the tuner listens on your phone without recording anything.</p></section><div class="cards"><div class="card"><h2>Tuner</h2><p>Auto, manual and chromatic modes for guitar, ukulele and bass. Drop D, Open G, DADGAD and more.</p></div><div class="card"><h2>Chords</h2><p>240 chords with several shapes each, generated for the tuning you play in. Left-handed mode.</p></div><div class="card"><h2>Metronome</h2><p>20–300 BPM, accents, subdivisions and tap tempo. Keeps running with the screen off.</p></div><div class="card"><h2>Ear training</h2><p>Short games to name notes by ear and find them on the fretboard.</p></div><div class="card"><h2>Capo and progressions</h2><p>See which capo fret lets you play a song with easy shapes, and practise ten common progressions in any key.</p></div><div class="card"><h2>Speed trainer</h2><p>The metronome raises the tempo step by step, so you can build speed on a riff without stopping.</p></div><div class="card"><h2>Practice log</h2><p>Minutes per day, your streak and your best tempo, kept on your phone.</p></div><div class="card"><h2>Offline and private</h2><p>No account, works without internet. Available in English, Vietnamese, Spanish, Portuguese, Indonesian and Hindi.</p></div></div></div>
+<footer><div class="wrap">Ambertune by JC Studio · <a href="mailto:luan91.official@gmail.com">luan91.official@gmail.com</a></div></footer>
+</body>
+</html>
